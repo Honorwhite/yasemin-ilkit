@@ -1,3 +1,20 @@
+
+// 0. Smooth Page Preloader Dismissal (waits for images/fonts, max 1500ms safety fallback)
+(function () {
+  const hidePreloader = () => {
+    const el = document.getElementById('pagePreloader');
+    if (!el || el.classList.contains('is-done')) return;
+    el.classList.add('is-done');
+    setTimeout(() => { el.remove(); }, 520);
+  };
+  if (document.readyState === 'complete') {
+    setTimeout(hidePreloader, 180);
+  } else {
+    window.addEventListener('load', () => setTimeout(hidePreloader, 220), { once: true });
+    setTimeout(hidePreloader, 1500);
+  }
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Modern Animated Mobile Hamburger & Glass Sheet + Accordions
   const toggleBtn = document.getElementById('mobileMenuToggle');

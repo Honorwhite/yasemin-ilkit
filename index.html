@@ -43,10 +43,16 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Op. Dr. Yasemin İlkit" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="css/style.css?v=20" />
+  <link rel="stylesheet" href="css/style.css?v=21" />
 </head>
 
 <body>
+  <div id="pagePreloader" class="page-preloader" aria-hidden="true">
+    <div class="preloader-emblem">
+      <img src="favicon.svg" alt="Op. Dr. Yasemin İlkit" width="68" height="68" />
+    </div>
+    <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+  </div>
   <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
 
   <!-- Modern Animated Mobile Navigation Sheet -->
@@ -204,7 +210,7 @@
 
           <!-- Doctor Cutout PNG (Real photo, background removed!) -->
           <div class="helix-doctor-wrap">
-            <img src="assets/doktor/hero-doctor-cutout.png?v=19" alt="Op. Dr. Yasemin İlkit" class="helix-doctor-img" />
+            <img src="assets/doktor/hero-doctor-cutout.png?v=19" alt="Op. Dr. Yasemin İlkit" class="helix-doctor-img" fetchpriority="high" decoding="sync" />
           </div>
 
           <!-- Top-Right Floating Pill Card -->
@@ -928,7 +934,7 @@
     </a>
   </div>
 
-  <script src="js/main.js?v=8"></script>
+  <script src="js/main.js?v=9"></script>
 </body>
 
 </html>
